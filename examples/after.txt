@@ -1,0 +1,1 @@
+Since cycle_counter scored 1 against the periodic opponent, it should win against any repeating opponent that plays rock, paper and scissors equally often. The shuffled average was positive, so it should also win against shuffled opponents generally.

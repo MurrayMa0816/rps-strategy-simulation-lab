@@ -1,0 +1,50 @@
+[
+  {
+    "schedule": "periodic",
+    "policy": "fixed_rock",
+    "games": 1,
+    "rounds": 60,
+    "total_payoff": 0,
+    "mean_payoff": 0
+  },
+  {
+    "schedule": "periodic",
+    "policy": "cycle_counter",
+    "games": 1,
+    "rounds": 60,
+    "total_payoff": 60,
+    "mean_payoff": 1
+  },
+  {
+    "schedule": "shift_one",
+    "policy": "fixed_rock",
+    "games": 1,
+    "rounds": 60,
+    "total_payoff": 0,
+    "mean_payoff": 0
+  },
+  {
+    "schedule": "shift_one",
+    "policy": "cycle_counter",
+    "games": 1,
+    "rounds": 60,
+    "total_payoff": 0,
+    "mean_payoff": 0
+  },
+  {
+    "schedule": "shift_two",
+    "policy": "fixed_rock",
+    "games": 1,
+    "rounds": 60,
+    "total_payoff": 0,
+    "mean_payoff": 0
+  },
+  {
+    "schedule": "shift_two",
+    "policy": "cycle_counter",
+    "games": 1,
+    "rounds": 60,
+    "total_payoff": -60,
+    "mean_payoff": -1
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "stage": "before",
+  "endpoint": "http://127.0.0.1:8085/v1/chat/completions",
+  "model_requested": "qwen2.5-1.5b-instruct-q4_k_m",
+  "model_returned": "qwen2.5-1.5b-instruct-q4_k_m",
+  "recorded_utc": "2026-12-26T02:20:36.445495+00:00",
+  "finish_reason": "stop"
+}

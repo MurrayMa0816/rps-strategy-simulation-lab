@@ -1,0 +1,1 @@
+I want to test whether cycle_counter is better. I will compare fixed_rock against periodic with cycle_counter against shuffled. I predict cycle_counter will earn more points.

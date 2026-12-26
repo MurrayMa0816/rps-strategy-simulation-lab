@@ -1,0 +1,34 @@
+[
+  {
+    "schedule": "periodic",
+    "policy": "fixed_rock",
+    "games": 30,
+    "rounds": 1800,
+    "total_payoff": 0,
+    "mean_payoff": 0
+  },
+  {
+    "schedule": "periodic",
+    "policy": "cycle_counter",
+    "games": 30,
+    "rounds": 1800,
+    "total_payoff": 1800,
+    "mean_payoff": 1
+  },
+  {
+    "schedule": "shuffled",
+    "policy": "fixed_rock",
+    "games": 30,
+    "rounds": 1800,
+    "total_payoff": 0,
+    "mean_payoff": 0
+  },
+  {
+    "schedule": "shuffled",
+    "policy": "cycle_counter",
+    "games": 30,
+    "rounds": 1800,
+    "total_payoff": 51,
+    "mean_payoff": 0.028333333333333332
+  }
+]

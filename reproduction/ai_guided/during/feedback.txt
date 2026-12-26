@@ -1,0 +1,2 @@
+Check: The learner changed the opponent schedule from periodic to shuffled, and the policy from cycle_counter to fixed_rock.
+Question: Use the schedule and policy fields to compare the payoff of the shuffled cycle_counter and the fixed_rock.

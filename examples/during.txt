@@ -1,0 +1,1 @@
+The shuffled cycle_counter averages 0.0283, which is higher than the periodic fixed_rock score of 0. I think this establishes that the policy caused the difference. I have not checked the individual rounds.

@@ -1,0 +1,1 @@
+Check: The learner is comparing two different opponent schedules: periodic and shuffled. The learner is also comparing two different player policies: fixed_rock and cycle_counter. The learner wants to isolate whether the player policy (cycle_counter) is better. To answer this question, the opponent schedule must be held fixed.

@@ -1,0 +1,1 @@
+To verify, the learner should inspect the individual rounds for the shuffled cycle_counter configuration.
